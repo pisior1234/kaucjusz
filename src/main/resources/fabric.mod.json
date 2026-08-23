@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "kaucjusz",
+  "version": "${version}",
+  "name": "Kaucjusz",
+  "description": "Dodaje owce Kaucjusza, ktore co 5 sekund szukaja partnera i leca do niego.",
+  "authors": [
+    "didek"
+  ],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.kaucjusz.KaucjuszMod"
+    ],
+    "client": [
+      "com.example.kaucjusz.client.KaucjuszClientMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "1.21.11"
+  }
+}
